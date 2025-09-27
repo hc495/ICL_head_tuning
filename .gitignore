@@ -1,0 +1,15 @@
+/logs
+*.pkl
+*.ipynb
+__pycache__
+.ipynb_checkpoints
+*.pdf
+*.png
+*.sh
+/experiment_matrial
+/figure
+/baseline_models
+/temp
+*.gz
+prototype.ipynb
+*.pickle
